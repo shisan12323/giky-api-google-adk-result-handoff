@@ -56,7 +56,7 @@ def handoff(node_input: dict):
     return {"action": "use_private_result_slots", "positions": node_input["positions"]}
 
 
-def missing(_node_input: dict):
+def missing():
     return {"action": "review_missing_result"}
 
 
@@ -64,11 +64,11 @@ def failure(node_input: dict):
     return {"action": "review_failure", "reason": node_input["failure"]}
 
 
-def reconcile(_node_input: dict):
+def reconcile():
     return {"action": "reconcile_existing_task"}
 
 
-def wait(_node_input: dict):
+def wait():
     return {"action": "wait_for_existing_task"}
 
 
